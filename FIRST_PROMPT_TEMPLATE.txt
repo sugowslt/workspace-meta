@@ -1,6 +1,7 @@
 아래 순서로 정확히 진행해줘.
 
 1) 먼저 이 파일들을 읽고 핵심을 5줄로 요약해줘:
+- workspace-meta/MEMORY_BOOTSTRAP.md
 - workspace-meta/USER_MASTER_PROFILE.md
 - workspace-meta/AI_PROFILE.md
 - workspace-meta/AI_CONTEXT.md
