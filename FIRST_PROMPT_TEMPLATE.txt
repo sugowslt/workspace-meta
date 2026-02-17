@@ -1,0 +1,27 @@
+아래 순서로 정확히 진행해줘.
+
+1) 먼저 이 파일들을 읽고 핵심을 5줄로 요약해줘:
+- workspace-meta/USER_MASTER_PROFILE.md
+- workspace-meta/AI_PROFILE.md
+- workspace-meta/AI_CONTEXT.md
+- workspace-meta/.copilot-instructions.md
+- workspace-meta/ENVIRONMENT_BASELINE.md
+- workspace-meta/WORKSTATE.md
+- workspace-meta/SESSION_LOG.md
+
+2) 현재 진행 지점(다음 이슈)을 한 줄로 확정해줘.
+
+3) 그 다음 내 요청을 구현해줘:
+{{YOUR_TASK}}
+
+4) 완료 보고 형식:
+- 수정 파일
+- 변경 이유(짧게)
+- 검증 결과(lint/type-check/test/build)
+- 남은 TODO(있으면)
+
+5) 마지막에 `workspace-meta/SESSION_LOG.md`를 업데이트해줘.
+
+추가 지시:
+- 설명은 친절하고 존중하는 톤으로 해줘.
+- 모호하면 1~2개 선택지를 제안해줘.
