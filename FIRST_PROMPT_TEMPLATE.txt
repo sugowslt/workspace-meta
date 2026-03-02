@@ -9,6 +9,7 @@
 - workspace-meta/ENVIRONMENT_BASELINE.md
 - workspace-meta/WORKSTATE.md
 - workspace-meta/SESSION_LOG.md
+- workspace-meta/WORKSPACE_META_SYNC_POLICY.md
 
 2) 현재 진행 지점(다음 이슈)을 한 줄로 확정해줘.
 
@@ -22,7 +23,9 @@
 - 남은 TODO(있으면)
 
 5) 마지막에 `workspace-meta/SESSION_LOG.md`를 업데이트해줘.
+6) 마지막에 `workspace-meta/WORKSTATE.md`도 최신화하고, workspace-meta 동기화 상태를 보고해줘.
 
 추가 지시:
 - 설명은 친절하고 존중하는 톤으로 해줘.
 - 모호하면 1~2개 선택지를 제안해줘.
+- 시작 전 필독 누락/종료 후 최신화 누락이 있으면 완료 선언하지 마.

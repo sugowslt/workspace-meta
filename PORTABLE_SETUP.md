@@ -11,9 +11,9 @@
 - 상위 워크스페이스: `backendgo` (슈퍼 레포)
 - 하위 독립 레포(서브모듈):
   - `project1` -> `kotlin-payment-core-api`
-  - `project2` -> (예정)
-  - `project3` -> (예정)
-  - `workspace-meta` -> (권장: 별도 메타 레포)
+  - `project2` -> `kotlin-order-settlement-async`
+  - `project3` -> `kotlin-backend-observability-lab`
+  - `workspace-meta` -> `workspace-meta`
 
 ### 왜 이 구조인가
 - `project1/2/3`는 이력/이슈/포트폴리오를 분리 유지
@@ -107,4 +107,5 @@ workspace-meta/ENVIRONMENT_BASELINE.md, workspace-meta/SESSION_LOG.md, workspace
 - [ ] workspace-meta 최신본 반영 (핵심)
 - [ ] `./gradlew test` 통과
 - [ ] 다음 작업 이슈 확인 (`week1-issues.md`)
+- [ ] `WORKSPACE_META_SYNC_POLICY.md` 기준으로 `WORKSTATE.md`/`SESSION_LOG.md` 최신화 확인
 

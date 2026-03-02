@@ -3,7 +3,9 @@
 ## 현재 상태 (2026-02-17)
 - `backendgo` 루트: 슈퍼 레포 초기화 완료
 - `project1`: 서브모듈 등록 완료 (`kotlin-payment-core-api`)
-- `project2`, `project3`, `workspace-meta`: 아직 원격 레포 연결 전
+- `project2`: 서브모듈 등록 완료 (`kotlin-order-settlement-async`)
+- `project3`: 서브모듈 등록 완료 (`kotlin-backend-observability-lab`)
+- `workspace-meta`: 서브모듈 등록 완료 (`workspace-meta`)
 
 ## 목표 상태
 - `backendgo` = 슈퍼 레포 (구조 고정)
@@ -14,11 +16,11 @@
 
 ## 1) GitHub에 먼저 준비할 레포
 필요 레포:
-1. backendgo-workspace (슈퍼 레포)
+1. kotlin-backendgo-workspace (슈퍼 레포)
 2. kotlin-payment-core-api (이미 있음)
-3. <project2-repo> (생성 필요)
-4. <project3-repo> (생성 필요)
-5. <workspace-meta-repo> (생성 필요)
+3. kotlin-order-settlement-async
+4. kotlin-backend-observability-lab
+5. workspace-meta
 
 ---
 
@@ -90,4 +92,6 @@ git submodule update --init --recursive
 ## 5) 충돌 방지 규칙
 - 같은 파일을 양기기에서 동시에 수정하지 않기
 - 세션 종료 시 `workspace-meta/SESSION_LOG.md` 업데이트
+- 세션 종료 시 `workspace-meta/WORKSTATE.md`도 함께 업데이트
 - 기능 변경 커밋은 반드시 README 업데이트 포함
+- `workspace-meta/WORKSPACE_META_SYNC_POLICY.md` 체크리스트 준수
