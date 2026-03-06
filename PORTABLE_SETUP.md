@@ -62,9 +62,9 @@ git submodule update --init --recursive
 ## 4) 일상 동기화 루틴
 
 ### A 기기에서 작업 후
-1. `projectX`에서 **한국어 상세 커밋 메시지로** `commit/push`
-2. `workspace-meta` 변경이 있으면 해당 레포도 **한국어 상세 커밋 메시지로** `commit/push`
-3. `backendgo`(슈퍼 레포)에서 submodule 포인터를 **한국어 상세 커밋 메시지로** `commit/push`
+1. `projectX`에서 **한국어 짧은 커밋 메시지로** `commit/push`
+2. `workspace-meta` 변경이 있으면 해당 레포도 **한국어 짧은 커밋 메시지로** `commit/push`
+3. `backendgo`(슈퍼 레포)에서 submodule 포인터를 **한국어 짧은 커밋 메시지로** `commit/push`
 
 ### B 기기에서 이어서 작업 전
 ```powershell

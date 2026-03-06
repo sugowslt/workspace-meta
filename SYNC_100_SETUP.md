@@ -83,9 +83,9 @@ git submodule update --init --recursive
 5. `workspace-meta/USER_MASTER_PROFILE.md`, `WORKSTATE.md`, `SESSION_LOG.md` 읽기
 
 ### 작업 후
-1. 작업한 하위 레포에서 한국어 상세 커밋 메시지로 commit/push
-2. `workspace-meta` 수정했다면 한국어 상세 커밋 메시지로 commit/push
-3. 마지막에 `backendgo`(슈퍼 레포)에서 submodule 포인터를 한국어 상세 커밋 메시지로 commit/push
+1. 작업한 하위 레포에서 한국어 짧은 커밋 메시지로 commit/push
+2. `workspace-meta` 수정했다면 한국어 짧은 커밋 메시지로 commit/push
+3. 마지막에 `backendgo`(슈퍼 레포)에서 submodule 포인터를 한국어 짧은 커밋 메시지로 commit/push
 
 ---
 
