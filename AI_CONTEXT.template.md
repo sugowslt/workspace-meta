@@ -44,8 +44,9 @@
 
 - [ ] 기능 동작 확인
 - [ ] lint/type-check/test/build 통과
-- [ ] README 업데이트
-- [ ] 커밋 메시지 명확
+- [ ] README 상세 업데이트
+- [ ] 트러블슈팅 발생 시 README/문서에 증상-원인-해결-선택 이유 기록
+- [ ] 커밋 메시지 한국어 상세 작성
 - [ ] 다음 단계가 문서에 반영됨
 
 ## Environment Switch (Example)

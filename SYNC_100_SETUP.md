@@ -32,7 +32,7 @@ cd C:\backendgo\workspace-meta
 git init
 git branch -M main
 git add .
-git commit -m "docs: initialize workspace meta context"
+git commit -m "docs: workspace-meta 초기 컨텍스트 문서 등록"
 # 아래 URL은 실제 생성한 repo로 교체
 git remote add origin <workspace-meta-repo-url>
 git push -u origin main
@@ -53,7 +53,7 @@ git submodule add <project3-repo-url> project3
 git submodule add <workspace-meta-repo-url> workspace-meta
 
 git add .gitmodules project1 project2 project3 workspace-meta
-git commit -m "chore: configure workspace submodules"
+git commit -m "chore: backendgo 워크스페이스 서브모듈 구조 구성"
 
 # 슈퍼 레포 원격 연결
 git remote add origin <backendgo-super-repo-url>
@@ -83,9 +83,9 @@ git submodule update --init --recursive
 5. `workspace-meta/USER_MASTER_PROFILE.md`, `WORKSTATE.md`, `SESSION_LOG.md` 읽기
 
 ### 작업 후
-1. 작업한 하위 레포에서 commit/push
-2. `workspace-meta` 수정했다면 commit/push
-3. 마지막에 `backendgo`(슈퍼 레포)에서 submodule 포인터 commit/push
+1. 작업한 하위 레포에서 한국어 상세 커밋 메시지로 commit/push
+2. `workspace-meta` 수정했다면 한국어 상세 커밋 메시지로 commit/push
+3. 마지막에 `backendgo`(슈퍼 레포)에서 submodule 포인터를 한국어 상세 커밋 메시지로 commit/push
 
 ---
 
@@ -94,4 +94,5 @@ git submodule update --init --recursive
 - 세션 종료 시 `workspace-meta/SESSION_LOG.md` 업데이트
 - 세션 종료 시 `workspace-meta/WORKSTATE.md`도 함께 업데이트
 - 기능 변경 커밋은 반드시 README 업데이트 포함
+- 기능/설정/운영 변경 시 README에 트러블슈팅을 상세 기록
 - `workspace-meta/WORKSPACE_META_SYNC_POLICY.md` 체크리스트 준수
