@@ -1,0 +1,16 @@
+# Local workspace context
+.copilot-instructions.md
+AI_CONTEXT.md
+AI_PROFILE.md
+CHAT_EXPORT_RAW.md
+ENVIRONMENT_BASELINE.md
+MEMORY_BOOTSTRAP.md
+SESSION_LOG.md
+USER_MASTER_PROFILE.md
+WORKSTATE.md
+
+# Local-only variants and secrets
+*.local.md
+*.private.md
+.env
+.env.local
