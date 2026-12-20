@@ -1,22 +1,22 @@
 # 100% 동일 작업환경 동기화 가이드 (Desktop ↔ Laptop)
 
 ## 현재 상태 (2026-02-17)
-- `backendgo` 루트: 슈퍼 레포 초기화 완료
+- `SettleSpan` 루트: 슈퍼 레포 초기화 완료
 - `project1`: 서브모듈 등록 완료 (`kotlin-payment-core-api`)
 - `project2`: 서브모듈 등록 완료 (`kotlin-order-settlement-async`)
 - `project3`: 서브모듈 등록 완료 (`kotlin-backend-observability-lab`)
 - `workspace-meta`: 서브모듈 등록 완료 (`workspace-meta`)
 
 ## 목표 상태
-- `backendgo` = 슈퍼 레포 (구조 고정)
+- `SettleSpan` = 슈퍼 레포 (구조 고정)
 - `project1`, `project2`, `project3`, `workspace-meta` = 각각 독립 레포(서브모듈)
-- 어느 기기든 `backendgo` 하나 clone + submodule update로 동일 구조 복원
+- 어느 기기든 `SettleSpan` 하나 clone + submodule update로 동일 구조 복원
 
 ---
 
 ## 1) GitHub에 먼저 준비할 레포
 필요 레포:
-1. kotlin-backendgo-workspace (슈퍼 레포)
+1. SettleSpan (슈퍼 레포)
 2. kotlin-payment-core-api (이미 있음)
 3. kotlin-order-settlement-async
 4. kotlin-backend-observability-lab
@@ -28,7 +28,7 @@
 
 ### A. workspace-meta 독립 레포 초기화 + 원격 연결
 ```powershell
-cd C:\backendgo\workspace-meta
+cd C:\SettleSpan\workspace-meta
 git init
 git branch -M main
 git add .
@@ -41,9 +41,9 @@ git push -u origin main
 ### B. project2 / project3 레포 생성 후 연결
 (각 폴더별로 init/commit/remote/push 수행)
 
-### C. backendgo(슈퍼 레포)에서 서브모듈 등록 완료
+### C. SettleSpan(슈퍼 레포)에서 서브모듈 등록 완료
 ```powershell
-cd C:\backendgo
+cd C:\SettleSpan
 # project1은 이미 등록됨
 # 아래 두 줄은 project2/project3 원격이 생긴 뒤 실행
 git submodule add <project2-repo-url> project2
@@ -53,10 +53,10 @@ git submodule add <project3-repo-url> project3
 git submodule add <workspace-meta-repo-url> workspace-meta
 
 git add .gitmodules project1 project2 project3 workspace-meta
-git commit -m "chore: backendgo 워크스페이스 서브모듈 구조 구성"
+git commit -m "chore: SettleSpan 워크스페이스 서브모듈 구조 구성"
 
 # 슈퍼 레포 원격 연결
-git remote add origin <backendgo-super-repo-url>
+git remote add origin https://github.com/sugowslt/SettleSpan.git
 git push -u origin main
 ```
 
@@ -64,8 +64,8 @@ git push -u origin main
 
 ## 3) 노트북에서 복제 (복붙)
 ```powershell
-git clone <backendgo-super-repo-url> backendgo
-cd backendgo
+git clone https://github.com/sugowslt/SettleSpan.git SettleSpan
+cd SettleSpan
 git submodule update --init --recursive
 ```
 
@@ -76,7 +76,7 @@ git submodule update --init --recursive
 ## 4) 일상 루틴 (양기기 공통)
 
 ### 작업 시작 전
-1. `cd backendgo`
+1. `cd SettleSpan`
 2. `git pull`
 3. `git submodule update --init --recursive`
 4. `project1` 기준 `./gradlew test` 확인
@@ -85,7 +85,7 @@ git submodule update --init --recursive
 ### 작업 후
 1. 작업한 하위 레포에서 한국어 짧은 커밋 메시지로 commit/push
 2. `workspace-meta` 수정했다면 한국어 짧은 커밋 메시지로 commit/push
-3. 마지막에 `backendgo`(슈퍼 레포)에서 submodule 포인터를 한국어 짧은 커밋 메시지로 commit/push
+3. 마지막에 `SettleSpan`(슈퍼 레포)에서 submodule 포인터를 한국어 짧은 커밋 메시지로 commit/push
 
 ---
 

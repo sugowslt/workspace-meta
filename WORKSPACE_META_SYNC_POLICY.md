@@ -40,7 +40,7 @@
 
 ## 4) 공유/동기화 절차(필수)
 1. `workspace-meta` 커밋/푸시
-2. 슈퍼 레포(`backendgo`)에서 submodule 포인터 커밋/푸시
+2. 슈퍼 레포(`SettleSpan`)에서 submodule 포인터 커밋/푸시
 3. 다음 기기에서 `git pull` + `git submodule update --init --recursive`
 
 ## 5) 빠른 체크리스트
