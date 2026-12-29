@@ -1,14 +1,10 @@
-# Repository Names Memo
+# SettleSpan 저장소 구성
 
-기준일: 2026-02-13
+| 경로 | 서비스 이름 | 담당 범위 |
+| --- | --- | --- |
+| `project1` | `settlespan_payment` | 결제 승인·취소, 기대 원장, 이벤트 발행 |
+| `project2` | `settlespan_settlement` | Kafka 소비, 승인·취소 원장 기록 |
+| `project3` | `settlespan_observability` | 요청 추적, 지연·오류 경보 실험 |
+| `workspace-meta` | `workspace-meta` | 초기화와 동기화 안내 |
 
-## 현재 상태
-- 1번 레포지토리(생성 완료): `kotlin-payment-core-api`
-- 2번 레포지토리(추천 이름): `kotlin-order-settlement-async`
-- 3번 레포지토리(추천 이름): `kotlin-backend-observability-lab`
-
-## 나중에 물어보면 이 기준으로 안내
-- "2, 3번 이름 뭐였지?" -> 위 추천 이름 그대로 안내
-- "세 레포 하나로 통합" -> 모노레포 권장 이름 예시:
-  - `kotlin-fintech-backend-portfolio`
-  - 하위 폴더: `project1-core-api`, `project2-async`, `project3-observability`
+복제 주소와 경로는 상위 저장소의 `.gitmodules`에서 관리합니다. 하위 저장소 이름이 바뀌어도 `project1`부터 `project3`까지의 경로는 유지합니다.
