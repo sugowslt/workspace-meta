@@ -2,11 +2,18 @@
 
 SettleSpan과 하위 저장소를 함께 관리하는 공용 설정과 동기화 도구입니다.
 
+## 하위 README가 최신 버전과 다를 때
+
+SettleSpan은 하위 저장소의 `main`을 따라가지 않고 커밋을 고정합니다. 모두 최신으로 바꾸면 같은 구성을 재현하기 어렵습니다.
+
+> [!TIP]
+> 최신 문서는 각 저장소의 `main`에서 보세요. 실행 전에는 상위 저장소에서 `git submodule status`로 고정 버전과 다른 항목(`+`)을 확인하세요.
+
 ## 포함 항목
 
 - 새 프로젝트 초기화 스크립트
-- 일괄 갱신: `sync-pull-all.ps1`은 상위 저장소를 pull하고 서브모듈을 지정된 커밋에 맞춥니다.
-- 푸시 점검: `sync-push-checklist.ps1`은 상태와 푸시 순서만 표시합니다. 직접 푸시하지 않습니다.
+- 일괄 갱신: [`sync-pull-all.ps1`](scripts/sync-pull-all.ps1)은 상위 저장소를 pull하고 서브모듈을 지정된 커밋에 맞춥니다.
+- 푸시 점검: [`sync-push-checklist.ps1`](scripts/sync-push-checklist.ps1)은 상태와 푸시 순서만 표시합니다. 직접 푸시하지 않습니다.
 - 이동 가능한 workspace 구성 절차
 - 저장소 이름과 동기화 정책
 - 로컬 작업 컨텍스트를 만들기 위한 템플릿
